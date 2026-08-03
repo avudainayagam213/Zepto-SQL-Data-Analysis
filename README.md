@@ -11,7 +11,7 @@ The primary objective of this project is to demonstrate practical SQL skills by 
 
 # 🎯 Project Objectives
 
-- Understand the dataset structure and quality.
+- Understand the dataset structure and quality
 - Import and prepare data for analysis.
 - Perform data cleaning and validation.
 - Conduct exploratory data analysis (EDA).
@@ -26,7 +26,7 @@ The primary objective of this project is to demonstrate practical SQL skills by 
 - SQL Server Management Studio (SSMS)
 - Microsoft Excel
 - GitHub
-- 
+
 
 ---
 
